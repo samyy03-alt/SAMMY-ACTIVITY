@@ -1,0 +1,25 @@
+*{
+    padding: 5px;
+}
+.main{
+    background: linear-gradient(to right,skyblue,pink);
+    border-radius: 10px;
+    margin-right:235px ;
+    margin-left: 25px;
+}
+.mid{
+    background: linear-gradient(to right,skyblue,pink);
+    border-radius: 10px;
+    margin-right:235px ;
+    margin-left: 225px;
+    margin-top: 5px;
+    text-align: center;
+}
+.mid p{
+    text-align: center;
+
+}
+
+
+
+

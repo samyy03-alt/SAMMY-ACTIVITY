@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contestant Ranking</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="main">
+    <h2>Contestant Ranking</h2>
+  <table id="tabulationTable">
+      <th>Contestant</th>
+      <th>20%</th>
+      <th>30%</th>
+      <th>50%</th>
+      <th>TOTAL</th>
+      <th>RANKING</th>
+      
+    </tr>
+    <tr>  
+      <td><input type="text" placeholder="enter name for contestant1:"></td>
+      <td><input type="number" placeholder="Prod" min="0" max="100" class="prod"></td>
+      <td><input type="number" placeholder="Talent" min="0" max="100" class="talent"></td>
+      <td><input type="number" placeholder="Gown" min="0" max="100" class="gown"></td>
+      <td class="total"><input type="number" placeholder="TOTAL-"></td>
+      <td class="rank"><input type="number" placeholder="RANK-"></td>
+    </tr>
+    <tr>
+      
+      <td><input type="text" placeholder="enter name for contestant2:"></td>
+      <td><input type="number" placeholder="Prod" min="0" max="100" class="prod"></td>
+      <td><input type="number" placeholder="Talent" min="0" max="100" class="talent"></td>
+      <td><input type="number" placeholder="Gown" min="0" max="100" class="gown"></td>
+      <td class="total"><input type="number" placeholder="TOTAL-"></td>
+      <td class="rank"><input type="number" placeholder="RANK-"></td>
+    </tr>
+    <tr>
+       
+      <td><input type="text" placeholder="enter name for contestant3:"></td>
+      <td><input type="number" placeholder="Prod" min="0" max="100" class="prod"></td>
+      <td><input type="number" placeholder="Talent" min="0" max="100" class="talent"></td>
+      <td><input type="number" placeholder="Gown" min="0" max="100" class="gown"></td>
+      <td class="total"><input type="number" placeholder="TOTAL-"></td>
+      <td class="rank"><input type="number" placeholder="RANK-"></td>
+    </tr>
+  </table>
+
+  <button onclick="calculateResults()">Calculate Results</button>
+
+  </div>
+  <script src="js.js"></script>
+</body>
+</html>
